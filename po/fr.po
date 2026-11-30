@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: fallingblocks.sanderklootwijk\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-12-28 15:38+0000\n"
-"PO-Revision-Date: 2026-10-05 10:51+0000\n"
-"Last-Translator: gerard patel <gxk89a17hv6@k-logic.fr>\n"
+"PO-Revision-Date: 2026-12-01 12:51+0000\n"
+"Last-Translator: Vlad Nirky <vlad_nirky@users.noreply.hosted.weblate.org>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/ubports/falling-"
 "blocks/fr/>\n"
 "Language: fr\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.10.1.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: ../qml/gui/AboutPage.qml:10 ../qml/gui/GamePage.qml:45
 msgid "About"
-msgstr ""
+msgstr "À propos"
 
 #: ../qml/gui/AboutPage.qml:68
 msgid "Version"
@@ -53,11 +53,11 @@ msgstr ""
 
 #: ../qml/gui/GameOverDialog.qml:31
 msgid "Close"
-msgstr ""
+msgstr "Fermer"
 
 #: ../qml/gui/GamePage.qml:38 ../qml/gui/SettingsPage.qml:11
 msgid "Settings"
-msgstr ""
+msgstr "Paramètres"
 
 #: ../qml/gui/LeftBlocksColumn.qml:34
 msgid "Highscore:"
