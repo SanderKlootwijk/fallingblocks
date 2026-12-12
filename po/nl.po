@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: fallingblocks.sanderklootwijk\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-12-28 15:38+0000\n"
-"PO-Revision-Date: 2026-06-26 19:59+0000\n"
-"Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
+"PO-Revision-Date: 2026-12-13 21:51+0000\n"
+"Last-Translator: Heimen Stoffels <vistaus@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/ubports/falling-"
 "blocks/nl/>\n"
 "Language: nl\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.7.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../qml/gui/AboutPage.qml:10 ../qml/gui/GamePage.qml:45
 msgid "About"
@@ -73,7 +73,7 @@ msgstr "Bewaard:"
 
 #: ../qml/gui/LeftButtonsColumn.qml:34 ../qml/gui/LeftButtonsColumn.qml:50
 msgid "Start"
-msgstr "Start"
+msgstr "Starten"
 
 #: ../qml/gui/LeftButtonsColumn.qml:50
 msgid "Stop"
