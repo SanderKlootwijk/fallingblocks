@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: fallingblocks.sanderklootwijk\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-12-28 15:38+0000\n"
-"PO-Revision-Date: 2027-01-02 00:48+0000\n"
+"PO-Revision-Date: 2027-01-02 06:14+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Indonesian <https://hosted.weblate.org/projects/ubports/"
 "falling-blocks/id/>\n"
@@ -21,35 +21,35 @@ msgstr ""
 
 #: ../qml/gui/AboutPage.qml:10 ../qml/gui/GamePage.qml:45
 msgid "About"
-msgstr ""
+msgstr "Tentang"
 
 #: ../qml/gui/AboutPage.qml:68
 msgid "Version"
-msgstr ""
+msgstr "Versi"
 
 #: ../qml/gui/AboutPage.qml:85
 msgid "Source code"
-msgstr ""
+msgstr "Kode sumber"
 
 #: ../qml/gui/AboutPage.qml:86
 msgid "Report issues"
-msgstr ""
+msgstr "Laporkan masalah"
 
 #: ../qml/gui/GameOverDialog.qml:10
 msgid "Game Over"
-msgstr ""
+msgstr "Permainan Berakhir"
 
 #: ../qml/gui/GameOverDialog.qml:10
 msgid "New Highscore"
-msgstr ""
+msgstr "Skor Tertinggi Baru"
 
 #: ../qml/gui/GameOverDialog.qml:12
 msgid "Your score is:"
-msgstr ""
+msgstr "Skor Anda:"
 
 #: ../qml/gui/GameOverDialog.qml:18
 msgid "New Game"
-msgstr ""
+msgstr "Permainan Baru"
 
 #: ../qml/gui/GameOverDialog.qml:31
 msgid "Close"
@@ -61,51 +61,51 @@ msgstr "Pengaturan"
 
 #: ../qml/gui/LeftBlocksColumn.qml:34
 msgid "Highscore:"
-msgstr ""
+msgstr "Skor tertinggi:"
 
 #: ../qml/gui/LeftBlocksColumn.qml:70
 msgid "Next block:"
-msgstr ""
+msgstr "Blok berikutnya:"
 
 #: ../qml/gui/LeftBlocksColumn.qml:116
 msgid "Stored:"
-msgstr ""
+msgstr "Tersimpan:"
 
 #: ../qml/gui/LeftButtonsColumn.qml:34 ../qml/gui/LeftButtonsColumn.qml:50
 msgid "Start"
-msgstr ""
+msgstr "Mulai"
 
 #: ../qml/gui/LeftButtonsColumn.qml:50
 msgid "Stop"
-msgstr ""
+msgstr "Berhenti"
 
 #: ../qml/gui/LeftButtonsColumn.qml:61 ../qml/gui/LeftButtonsColumn.qml:72
 msgid "Pause"
-msgstr ""
+msgstr "Jeda"
 
 #: ../qml/gui/LeftButtonsColumn.qml:72
 msgid "Resume"
-msgstr ""
+msgstr "Lanjutkan"
 
 #: ../qml/gui/PauseOverlay.qml:13
 msgid "Paused"
-msgstr ""
+msgstr "Dijeda"
 
 #: ../qml/gui/ScoreBlock.qml:16
 msgid "Score:"
-msgstr ""
+msgstr "Skor:"
 
 #: ../qml/gui/ScoreBlock.qml:32
 msgid "Lines:"
-msgstr ""
+msgstr "Baris:"
 
 #: ../qml/gui/ScoreBlock.qml:45
 msgid "Level:"
-msgstr ""
+msgstr "Level:"
 
 #: ../qml/gui/SettingsPage.qml:46
 msgid "Dark Mode"
-msgstr ""
+msgstr "Mode Gelap"
 
 #: ../qml/gui/SettingsPage.qml:80
 msgid "Music"
@@ -113,12 +113,12 @@ msgstr "Musik"
 
 #: ../qml/gui/SettingsPage.qml:116
 msgid "Sound Effects"
-msgstr ""
+msgstr "Efek Suara"
 
 #: ../qml/gui/SettingsPage.qml:151
 msgid "Drop sensitivity"
-msgstr ""
+msgstr "Sensitivitas jatuh"
 
 #: fallingblocks.desktop.in.h:1
 msgid "Falling Blocks"
-msgstr ""
+msgstr "Blok Jatuh"
